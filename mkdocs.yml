@@ -1,0 +1,48 @@
+site_name: OwnershipApi
+site_description: Документация сервиса OwnershipApi
+docs_dir: docs
+
+theme:
+  name: material
+  language: ru
+  features:
+    - navigation.top
+    - navigation.sections
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Тёмная тема
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Светлая тема
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Обзор: index.md
+  - Архитектура: architecture.md
+  - API:
+      - Общие соглашения: api/overview.md
+      - POST /file/: api/file.md
+      - GET /getInfoForOneCad: api/get-info-for-one-cad.md
+      - GET /searchObjectCadastrByAddress: api/search-object-cadastr-by-address.md
+      - GET /getInfoNspd: api/get-info-nspd.md
+      - GET /getPomNspd: api/get-pom-nspd.md
+  - Руководства:
+      - Параметры: guides/params.md
+      - Кадастровый номер: guides/cadastral-number.md
+      - Поля rr_info: guides/rr-info-fields.md
+      - Примеры: guides/examples.md
+  - FAQ: faq.md

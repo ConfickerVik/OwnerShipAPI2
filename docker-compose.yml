@@ -1,0 +1,9 @@
+version: '3'
+services:
+  app:
+    build: .
+    container_name: 'ownership'
+    restart: always
+    ports:
+      - "5003:5000"
+    command: uvicorn API:app --host 0.0.0.0 --port 5000 --workers 4
